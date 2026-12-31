@@ -1,0 +1,21 @@
+# Зависимости
+node_modules/
+
+# Сборка исходного проекта (переносимая версия в heat-scheme-portable/app хранится в репозитории)
+heat-scheme/dist/
+
+# Логи
+*.log
+
+# Локальные настройки и окружение
+*.local
+.env
+.env.*
+
+# ОС и редакторы
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
