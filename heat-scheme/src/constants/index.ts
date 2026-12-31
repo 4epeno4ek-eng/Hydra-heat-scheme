@@ -6,6 +6,13 @@ import type {
   ProjectSettings,
 } from '../types'
 
+/** Репозиторий проекта на GitHub. */
+export const REPO_URL = 'https://github.com/4epeno4ek-eng/Hydra-heat-scheme'
+
+/** Версия программы и дата выпуска (версия package.json — 1.0.0). */
+export const APP_VERSION = '1.0'
+export const APP_RELEASE_DATE = '01.01.2027'
+
 export const CP = 4.187
 export const GCAL_TO_KW = 1163
 export const MIN_VELOCITY = 0.3

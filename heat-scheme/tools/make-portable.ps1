@@ -89,6 +89,7 @@ Copy-Item (Join-Path $tools 'start-linux.sh') (Join-Path $Target 'start.sh') -Fo
 
 $readme = @'
 Гидравлические схемы теплосети — переносимая версия
+Версия 1.0 · дата выпуска 01.01.2027
 
 Устанавливать ничего не нужно: ни Node.js, ни npm, ни сборка.
 Нужен только браузер и то, что уже есть в системе: Windows — PowerShell,

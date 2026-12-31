@@ -1,3 +1,5 @@
+import { APP_RELEASE_DATE, APP_VERSION, REPO_URL } from '../constants'
+
 /**
  * Подробная справка по методике расчёта для вкладки «Настройки».
  * Формулы и константы здесь повторяют src/lib/calc.ts и src/constants/index.ts —
@@ -504,6 +506,16 @@ export function FormulasHelp() {
           только L, DN, G, v и ΔP.
         </p>
       </details>
+      <p className="formula-hint formula-repo">
+        Исходный код, переносимая версия и документация —{' '}
+        <a className="github-inline-link" href={REPO_URL} target="_blank" rel="noopener noreferrer">
+          на GitHub
+        </a>
+        .
+      </p>
+      <p className="formula-hint formula-version">
+        Версия {APP_VERSION} · дата выпуска {APP_RELEASE_DATE}.
+      </p>
     </div>
   )
 }

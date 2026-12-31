@@ -1,10 +1,11 @@
 import { memo, useRef } from 'react'
 import { useReactFlow } from '@xyflow/react'
 import type { ChangeEvent } from 'react'
-import { CONSUMER_TYPE_LABELS } from '../constants'
+import { APP_RELEASE_DATE, APP_VERSION, CONSUMER_TYPE_LABELS } from '../constants'
 import { saveProjectWithNotice } from '../lib/projectIO'
 import { useProjectStore } from '../store/useProjectStore'
 import type { AppNode } from '../types'
+import { GitHubLink } from './GitHubLink'
 
 function nodeSubtitle(node: AppNode): string {
   switch (node.type) {
@@ -193,6 +194,10 @@ export const LeftPanel = memo(function LeftPanel() {
       <div className="panel-foot">
         <div>
           {consumers} потр. · {edgesCount} связей
+        </div>
+        <GitHubLink />
+        <div className="app-version">
+          Версия {APP_VERSION} · {APP_RELEASE_DATE}
         </div>
         <div className="muted small">
           Соединяйте узлы, потянув за точку на карточке
