@@ -195,12 +195,12 @@ export const LeftPanel = memo(function LeftPanel() {
         <div>
           {consumers} потр. · {edgesCount} связей
         </div>
+        <div className="muted small">
+          Соединяйте узлы, потянув за точку на карточке
+        </div>
         <GitHubLink />
         <div className="app-version">
           Версия {APP_VERSION} · {APP_RELEASE_DATE}
-        </div>
-        <div className="muted small">
-          Соединяйте узлы, потянув за точку на карточке
         </div>
       </div>
     </aside>
